@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Downloader API & UI",
+  "description": "A full-stack YouTube video downloader with a clean API and modern interface.",
+  "requestFramePermissions": []
+}
